@@ -1,0 +1,3 @@
+#include "resource.h"
+
+IDI_EXSPLIT ICON "ExSplit.ico"

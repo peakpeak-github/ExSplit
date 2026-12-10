@@ -1,0 +1,1 @@
+#define IDI_EXSPLIT 101
