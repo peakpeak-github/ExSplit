@@ -52,9 +52,9 @@ All required libraries are linked via `#pragma comment(lib, …)` in the source,
 |---------------|------------------------|
 | `exsplit.cpp` | The whole application  |
 | `exsplit.h`   | Function declarations  |
-| `Exsplit.rc`  | Resource script (icon) |
+| `exsplit.rc`  | Resource script (icon) |
 | `resource.h`  | Resource IDs           |
-| `ExSplit.ico` | Application icon       |
+| `exSplit.ico` | Application icon       |
 
 ## Requirements
 Windows 10 or Windows 11.
