@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Exsplit.vcxproj" Id="6eb6cddb-0906-465a-9afb-fbda86462704" />
+</Solution>
