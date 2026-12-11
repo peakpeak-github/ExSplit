@@ -32,4 +32,8 @@
       <Filter>Resource Files</Filter>
     </ResourceCompile>
   </ItemGroup>
+  <ItemGroup>
+    <None Include="README.md" />
+    <None Include="x64\Release\Exsplit.ini" />
+  </ItemGroup>
 </Project>
