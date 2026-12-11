@@ -39,12 +39,7 @@ The last used folders are stored in `ExSplit.ini` next to the executable. If a s
 
 ## Building
 Requires Visual Studio (2022 17.14 or later) with the *Desktop development with C++* workload.
-
-1. Open the solution / project in Visual Studio.
-2. Project settings:
-   - **Advanced → Character Set:** Use Multi-Byte Character Set
-   - **Linker → System → SubSystem:** Windows (/SUBSYSTEM:WINDOWS)
-3. Build.
+Open the solution / project in Visual Studio. and build.
 All required libraries are linked via `#pragma comment(lib, …)` in the source, so no extra linker settings are needed.
 
 ### Files
